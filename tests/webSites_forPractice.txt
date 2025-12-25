@@ -1,0 +1,15 @@
+https://www.demoblaze.com/
+
+Playwright with JS Series - https://www.youtube.com/watch?v=yOuElUSfAs8&list=PLUDwpEzHYYLsw33jpra65LIvX1nKWpp7-
+
+https://demo.nopcommerce.com/register
+
+https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+
+https://testautomationpractice.blogspot.com/
+
+https://ui.vision/demo/webtest/frames/
+
+https://swisnl.github.io/jQuery-contextMenu/demo.html - For mouse Right click
+
+https://gotranscript.com/text-compare - for keyboard actions.
